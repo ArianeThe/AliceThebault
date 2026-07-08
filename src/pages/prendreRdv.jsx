@@ -21,13 +21,13 @@ const PrendreRdv = () => {
 
           <div className="columnR infoR">
             <h3>Jours et horaires de consultations (à partir de Septembre 2026):</h3>
-            <p>Lundi : 09h45 - 13h30, 15h00 - 19h30</p>
+            <p><h3>Lundi :</h3> 09h45 - 13h30, 15h00 - 19h30</p>
             <p>une semaine sur deux : 9h15 - 13h45, 15h00 - 19h30</p>
-            <p>Mardi : 09h45 - 13h30, 15h00 - 17h15</p>
+            <p><h3>Mardi :</h3> 09h45 - 13h30, 15h00 - 17h15</p>
             <p>une semaine sur deux:  09h15 - 13h45, 15h00 - 17h15</p>
-            <p>Mercredi : 09h15 - 12h15, </p>
-            <p>une semaine sur deux :13h30 - 16h00</p>
-            <p>Jeudi : 09h45 - 13h30</p>
+            <p><h3>Mercredi : </h3>09h15 - 12h15, </p>
+            <p>une semaine sur deux : 09h15 - 12h15,13h30 - 16h00</p>
+            <p><h3>Jeudi : </h3>09h45 - 13h30</p>
             <p> une semaine sur deux : 09h15 - 13h45</p>
             <p>Sur rendez-vous</p>
 
